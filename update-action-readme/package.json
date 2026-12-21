@@ -14,7 +14,7 @@
     "@schemastore/github-action": "1.0.4",
     "@types/node": "24.19.2",
     "tsup": "8.5.1",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "@actions/core": "3.0.1",
