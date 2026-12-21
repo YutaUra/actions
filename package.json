@@ -11,6 +11,6 @@
     "@biomejs/biome": "2.5.15",
     "@changesets/cli": "2.31.1",
     "@tsconfig/strictest": "2.0.8",
-    "vitest": "4.1.12"
+    "vitest": "5.1.2"
   }
 }
