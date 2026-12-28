@@ -13,6 +13,6 @@ jobs:
         with:
           app-id: ${{ secrets.BOT_APP_ID }}
           private-key: ${{ secrets.BOT_PRIVATE_KEY }}
-      - uses: int128/wait-for-workflows-action@e3d231ad6e2451f31d1f39a77966f4d60ba0d825 # v1.115.0
+      - uses: int128/wait-for-workflows-action@16771d82e477f9d70adfe5bfe0b1197b01864aac # v1.117.0
         with:
           token: ${{ steps.app-token.outputs.token }}
